@@ -7,7 +7,7 @@ Leht on informatiivne.
 Leht on kooditud keeltes HTML, CSS ja JS.
 
 Lehe autorid on:
-Hendrik Püss - Kohvijookide vaheleht
-Martin Koitjärv - Kasvatamise vaheleht
-Robert Raul Matsar - Tootmise vaheleht ja esileht
+* Hendrik Püss - Kohvijookide vaheleht
+* Martin Koitjärv - Kasvatamise vaheleht
+* Robert Raul Matsar - Tootmise vaheleht ja esileht
 
